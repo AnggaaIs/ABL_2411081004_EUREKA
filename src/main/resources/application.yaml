@@ -3,6 +3,9 @@ spring:
     name: eureka-service
 server:
   port: 8761
+app:
+  jwt:
+    secret: a764805aa7a9713fba7d6654589b80e810deebe20980fd96b2e08fced3e0a1f8
 eureka:
   client:
     register-with-eureka: false
