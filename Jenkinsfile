@@ -1,10 +1,3 @@
-// Pipeline CI/CD service: eureka
-// Job Jenkins: "abl-eureka" (Pipeline script from SCM, branch main, path Jenkinsfile)
-//
-// docker-compose.yml sengaja TIDAK diubah: image dibangun dengan nama yang sudah
-// dipakai compose (abl_project-copy-eureka-service), lalu compose hanya menjalankan
-// container dari image tersebut (--no-build).
-
 pipeline {
   agent any
 
